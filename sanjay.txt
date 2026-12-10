@@ -1,3 +1,1 @@
-Hi my name is sanjay.txt
-I have made some changes into it
-Now i am adding this file to check if i can ammend the two commits or not
+hi my name is sanjay jindal
